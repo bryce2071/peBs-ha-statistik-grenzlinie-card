@@ -1,5 +1,5 @@
 /*
- * Statistik-Grenzlinie-Karte für Home Assistant  –  v1.1.0
+ * Statistik-Grenzlinie-Karte für Home Assistant  –  v1.3.3
  * Zeigt die normale Statistik-Grafik von Home Assistant (statistics-graph) und zieht eine rote
  * Linie bei der eingestellten kWh-Anzeige (max_y_axis) – aber nur, wenn im gezeigten Zeitraum
  * ein Wert darüber liegt. Bleibt alles darunter, sieht die Grafik aus wie bisher.
@@ -18,12 +18,12 @@
  * Bearbeiten-Dialog (seit 1.1.0): oben der Editor der Statistik-Grafik von Home Assistant,
  * darunter die Einstellungen der Grenzlinie.
  *
- * Quelle: https://github.com/bryce2071/peBs-statistik-grenzlinie-card (MIT-Lizenz)
+ * Quelle: https://github.com/bryce2071/peBs-ha-statistik-grenzlinie-card (MIT-Lizenz)
  */
 (() => {
   const TAG = "statistik-grenzlinie-card";
   const EDITOR_TAG = `${TAG}-editor`;
-  const VERSION = "1.3.2";
+  const VERSION = "1.3.3";
   if (customElements.get(TAG)) return;
 
   const LINE_ID = "statistik-grenzlinie";
